@@ -13,4 +13,4 @@ Welcome to the KickingProgram wiki!
   _RSSクローラーサンプル
 
 * `py-ui-project`:
-  _python 単体テストサンプル
+  _python 単体テストサンプル [Note](https://github.com/YooWaan/KickingProgram/wiki/EnvironmentSetup)
