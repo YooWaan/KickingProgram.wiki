@@ -9,8 +9,8 @@ Welcome to the KickingProgram wiki!
 * `non-blocking`:
   _ノンブロッキングサンプル
 
-* `py-crawl`
+* `py-crawl`:
   _RSSクローラーサンプル
 
-* `py-ui-project`
+* `py-ui-project`:
   _python 単体テストサンプル
