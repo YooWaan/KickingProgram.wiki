@@ -1,11 +1,11 @@
 ## Tools
 
 * setup
-** chef solo
-** puppet
-** ansible
+ * chef solo
+ * puppet
+ * ansible
 
 
 * verification
-** serverspec
-** gurad
+ * serverspec
+ * gurad
